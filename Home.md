@@ -5,7 +5,8 @@
 
 * React
 1. * Redux
-1. * Raect router
+1. * Saga
+1. * React router
 1. * React boostrap
 * Test
 * SACSS + BEM
